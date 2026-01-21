@@ -1,0 +1,14 @@
+c:\Users\denaa\rdi-aula12\UmUsuario\bin\Debug\net10.0\UmUsuario.exe
+C:\Users\denaa\rdi-aula12\UmUsuario\bin\Debug\net10.0\UmUsuario.deps.json
+C:\Users\denaa\rdi-aula12\UmUsuario\bin\Debug\net10.0\UmUsuario.runtimeconfig.json
+c:\Users\denaa\rdi-aula12\UmUsuario\bin\Debug\net10.0\UmUsuario.dll
+c:\Users\denaa\rdi-aula12\UmUsuario\bin\Debug\net10.0\UmUsuario.pdb
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.AssemblyInfoInputs.cache
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.AssemblyInfo.cs
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.csproj.CoreCompileInputs.cache
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.dll
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\refint\UmUsuario.dll
+c:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.pdb
+C:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\UmUsuario.genruntimeconfig.cache
+C:\Users\denaa\rdi-aula12\UmUsuario\obj\Debug\net10.0\ref\UmUsuario.dll
